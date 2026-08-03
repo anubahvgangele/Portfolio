@@ -294,29 +294,44 @@
         <h3 class="contactus-subheading">
             Qustion,thoughts, or just want to say hello?</h3>
             <div class="contactus-form-container">
-                <form class="form" action="">
-                    <div class="fromfield-container">
-                        <input class="formfield" 
-                        type="text" name="name" 
-                        id="" 
-                        placeholder="Enter your name" />
-
-                        <input class="formfield"
-                        type="email"
-                        id=""
-                        placeholder="Enter your email address" />
-                        
-                        
-                        <input class="formfield"
+                <form
+                class="form"
+                action="https://formspree.io/f/xojggwry"
+                method="POST"
+                >
+                <div class="fromfield-container">
+                        <input
+                        class="formfield"
                         type="text"
-                        id=""
-                        placeholder="Enter your subject" />
-                       <textarea class="formfield fromfield-textarea"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                        />
+                        
+                        <input
+                        class="formfield"
+                        type="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                        />
+                        
+                        <input
+                        class="formfield"
+                        type="text"
+                        name="subject"
+                        placeholder="Enter your subject"
+                        required
+                        />
+                        
+                        <textarea
+                        class="formfield fromfield-textarea"
                         name="message"
-                        id=""
                         rows="10"
                         cols="30"
-                        placeholder="Enter your message"></textarea>
+                        placeholder="Enter your message"
+                        required
+                        ></textarea>
                         
                         <button type="submit"  class="btn" id="sumbit-btn">
                             Send Message <i class="sumbit-icon fa-solid fa-paper-plane"></i>
