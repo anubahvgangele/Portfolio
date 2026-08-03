@@ -652,3 +652,184 @@ footer{
     display: flex;
     gap: 1rem;
 }
+/* ================= Responsive ================= */
+
+@media (max-width: 768px) {
+
+    .con,
+    .container,
+    .project-container{
+        width: 100%;
+        padding: 0 20px;
+        margin: 0 auto;
+    }
+
+    .nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-item{
+        padding: 0;
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .text{
+        margin-left: 0;
+        font-size: 24px;
+    }
+
+    /* Hero */
+
+    .horo-section{
+        position: static;
+        flex-direction: column-reverse;
+        gap: 2rem;
+        text-align: center;
+        margin: 2rem 0;
+    }
+
+    .horo-section-left{
+        align-items: center;
+    }
+
+    .horo-section-heading{
+        font-size: 28px;
+    }
+
+    .horo-section-subheading{
+        font-size: 34px;
+        line-height: 40px;
+    }
+
+    .horo-description{
+        width: 100%;
+    }
+
+    .hero-section-right{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .user-image img{
+        width: 260px;
+        max-width: 100%;
+    }
+
+    .faded-text{
+        display: none;
+    }
+
+    /* Projects */
+
+    .page-header{
+        font-size: 45px;
+    }
+
+    .projectcard{
+        width: 100%;
+        height: auto;
+        min-height: 450px;
+    }
+
+    #project02,
+    #project04{
+        margin: 0;
+    }
+
+    .project-content{
+        left: 0;
+        right: 0;
+        bottom: 20px;
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .project-content-left,
+    .project-content-right{
+        left: 0;
+        right: 0;
+    }
+
+    .projectnumber{
+        display: none;
+    }
+
+    .poject-heading{
+        font-size: 35px;
+    }
+
+    .project-subheading{
+        width: 100%;
+    }
+
+    .skills-content{
+        width: 100%;
+    }
+
+    /* Skills */
+
+    .skills-container{
+        flex-direction: column;
+        padding: 2rem 1rem;
+        margin: 4rem auto;
+    }
+
+    .skill-container-left,
+    .skill-container-right{
+        width: 100%;
+        padding: 0;
+    }
+
+    .skill-heading{
+        font-size: 38px;
+    }
+
+    .caps{
+        font-size: 60px;
+    }
+
+    .skill-logo{
+        width: 60px;
+    }
+
+    .skill-faded-text{
+        display: none;
+    }
+
+    /* Contact */
+
+    .contactus-heading{
+        font-size: 45px;
+        padding: 1rem;
+    }
+
+    .contactus-subheading{
+        font-size: 22px;
+        margin: 0 1rem;
+    }
+
+    .form{
+        width: 100%;
+        margin: 1rem 0;
+    }
+
+    .formfield{
+        padding: 0 1rem;
+    }
+
+    /* Footer */
+
+    .footer-wrapper{
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 0;
+    }
+
+    .footer-faded-text{
+        display: none;
+    }
+}
